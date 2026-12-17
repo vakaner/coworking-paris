@@ -1,0 +1,23 @@
+# Environnements virtuels
+env/
+venv/
+.venv/
+
+# Fichiers générés par Python
+__pycache__/
+*.py[cod]
+
+# Secrets (ne jamais publier)
+.env
+.streamlit/secrets.toml
+
+# Éditeurs
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Système et Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
